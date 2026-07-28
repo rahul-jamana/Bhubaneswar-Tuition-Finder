@@ -5,7 +5,7 @@ import { api } from '../utils/api';
 import { 
   User, Mail, Phone, GraduationCap, Award, MapPin, 
   DollarSign, FileText, CheckCircle2, AlertCircle, 
-  Map, Eye, Save, Send, Sparkles, X, ChevronRight, Upload, Calendar
+  Map, Eye, Save, Send, Sparkles, X, ChevronRight, Upload, Calendar, BookOpen, Star
 } from 'lucide-react';
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet';
 import L from 'leaflet';
