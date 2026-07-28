@@ -43,80 +43,150 @@ a, button, select, input, textarea {
 input:focus, select:focus, textarea:focus {
   background-color: #ffffff !important;
   border-color: #2563eb !important;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15) !important;
 }
 
 .dark input:focus, .dark select:focus, .dark textarea:focus {
   background-color: #0f172a !important;
   border-color: #3b82f6 !important;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2) !important;
 }
 
-/* Glassmorphism Styles */
+/* ==========================================
+   ✨ PREMIUM CSS DESIGN SYSTEM & AESTHETICS
+   ========================================== */
+
+/* 1. Premium Glassmorphic Cards */
 .glass-card {
-  background: rgba(255, 255, 255, 0.45);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04),
+              0 1px 2px 0 rgba(0, 0, 0, 0.02);
 }
 
 .dark .glass-card {
-  background: rgba(15, 23, 42, 0.45);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
 }
 
+.glass-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.07),
+              0 2px 4px 0 rgba(0, 0, 0, 0.03);
+  border-color: rgba(37, 99, 235, 0.2);
+}
+
+.dark .glass-card:hover {
+  border-color: rgba(59, 130, 246, 0.15);
+}
+
+/* 2. Glassmorphic Navigation Bar */
 .glass-navbar {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.01);
 }
 
 .dark .glass-navbar {
-  background: rgba(15, 23, 42, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
 }
 
-/* Custom Scrollbars */
+/* 3. Glowing Text Gradients */
+.text-gradient-blue {
+  background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient-blue {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #1d4ed8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 4. Interactive Animated Gradient Borders */
+.animated-border {
+  position: relative;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(135deg, #3b82f6, #818cf8) border-box;
+  border: 1px solid transparent;
+  border-radius: 16px;
+}
+
+.dark .animated-border {
+  background: linear-gradient(#0f172a, #0f172a) padding-box,
+              linear-gradient(135deg, #1d4ed8, #4f46e5) border-box;
+}
+
+.animated-border:hover {
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(135deg, #2563eb, #4f46e5, #ec4899) border-box;
+}
+
+.dark .animated-border:hover {
+  background: linear-gradient(#0f172a, #0f172a) padding-box,
+              linear-gradient(135deg, #3b82f6, #6366f1, #d946ef) border-box;
+}
+
+/* 5. Custom Readable Scrollbars */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
   background: #cbd5e1;
-  border-radius: 4px;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
 }
 .dark ::-webkit-scrollbar-thumb {
   background: #334155;
+  border: 2px solid transparent;
+  background-clip: padding-box;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #94a3b8;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+  border: 2px solid transparent;
+  background-clip: padding-box;
 }
 
-/* Map Overrides */
+/* 6. Interactive Leaflet Map */
 .leaflet-container {
   width: 100%;
   height: 100%;
-  border-radius: 12px;
+  border-radius: 16px;
   font-family: inherit;
   z-index: 10;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
 }
 
 .dark .leaflet-tile {
-  filter: brightness(0.6) invert(1) contrast(3) hue-rotate(200deg) saturate(0.3);
+  filter: brightness(0.65) invert(1) contrast(3) hue-rotate(200deg) saturate(0.35);
 }
 
-/* Keyframe animations */
+/* 7. Keyframe Micro-Animations */
 @keyframes float {
   0% { transform: translateY(0px); }
-  50% { transform: translateY(-8px); }
+  50% { transform: translateY(-6px); }
   100% { transform: translateY(0px); }
 }
 
@@ -124,7 +194,16 @@ input:focus, select:focus, textarea:focus {
   animation: float 4s ease-in-out infinite;
 }
 
-/* Skeleton Loading styles */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .85; transform: scale(1.02); }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3s ease-in-out infinite;
+}
+
+/* 8. Skeleton Shimmer Effects */
 .skeleton {
-  @apply animate-pulse bg-slate-200 dark:bg-slate-800 rounded;
+  @apply animate-pulse bg-slate-200 dark:bg-slate-800 rounded-xl;
 }
