@@ -97,6 +97,14 @@ const TutorSchema = new mongoose.Schema({
     enum: ['Male', 'Female', 'Other'],
     default: 'Male'
   },
+  dob: {
+    type: String,
+    default: ''
+  },
+  specialization: {
+    type: String,
+    default: ''
+  },
   college: {
     type: String,
     default: ''

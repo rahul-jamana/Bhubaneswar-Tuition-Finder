@@ -1,8 +1,11 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, Home, Search, ShieldCheck } from 'lucide-react';
 
 const TutorSubmitted = () => {
+  const location = useLocation();
+  const displayMessage = (location.state && location.state.message) || 'Your profile has been submitted and is awaiting admin verification. Once approved, it will appear in tutor search results.';
+
   return (
     <div className="flex flex-col items-center justify-center min-h-[calc(100vh-4rem)] px-4 text-center bg-white text-slate-900 transition-colors">
       <div className="max-w-md p-8 border border-slate-200 rounded-2xl bg-white shadow-xl space-y-6 animate-float">
@@ -19,7 +22,7 @@ const TutorSubmitted = () => {
         </div>
 
         <p className="text-sm text-slate-500 leading-relaxed border-t border-b border-slate-100 py-4">
-          Your profile has been submitted and is awaiting admin verification. Once approved, it will appear in tutor search results.
+          {displayMessage}
         </p>
 
         <div className="flex flex-col sm:flex-row justify-center gap-3 pt-2">

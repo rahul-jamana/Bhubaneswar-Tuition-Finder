@@ -254,7 +254,7 @@ router.get('/tutors', (req, res) => {
 });
 
 router.post('/tutors', (req, res) => {
-  const { name, email, phone, gender, qualification, college, experience, subjects, classes, boards, teachingMode, languages, area, address, pincode, fees, demoAvailable, availability } = req.body;
+  const { name, email, phone, gender, dob, qualification, college, specialization, experience, subjects, classes, boards, teachingMode, languages, area, address, pincode, fees, demoAvailable, availability } = req.body;
   
   if (store.users.some(u => u.email === email)) {
     return res.status(400).json({ success: false, message: 'Tutor profile already exists with this email address' });
@@ -273,8 +273,10 @@ router.post('/tutors', (req, res) => {
     phone,
     photo: '',
     gender: gender || 'Male',
+    dob: dob || '',
     qualification,
     college: college || '',
+    specialization: specialization || '',
     experience: Number(experience) || 0,
     subjects: Array.isArray(subjects) ? subjects : JSON.parse(subjects || '[]'),
     classes: Array.isArray(classes) ? classes : JSON.parse(classes || '[]'),

@@ -151,8 +151,10 @@ exports.createTutorOnboard = async (req, res) => {
       email,
       phone,
       gender,
+      dob,
       qualification,
       college,
+      specialization,
       experience,
       subjects, // JSON array
       classes, // JSON array
@@ -227,8 +229,10 @@ exports.createTutorOnboard = async (req, res) => {
       phone,
       photo: photoPath,
       gender: gender || 'Male',
+      dob: dob || '',
       qualification,
       college: college || '',
+      specialization: specialization || '',
       experience: Number(experience) || 0,
       subjects: parsedSubjects,
       classes: parsedClasses,

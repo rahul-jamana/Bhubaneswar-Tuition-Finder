@@ -27,6 +27,7 @@ import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsConditions from './pages/TermsConditions';
 import NotFound from './pages/NotFound';
 import BecomeTutor from './pages/BecomeTutor';
+import PostTutorProfile from './pages/PostTutorProfile';
 import TutorSubmitted from './pages/TutorSubmitted';
 
 function App() {
@@ -55,6 +56,7 @@ function App() {
                 <Route path="/privacy" element={<PrivacyPolicy />} />
                 <Route path="/terms" element={<TermsConditions />} />
                 <Route path="/become-tutor" element={<BecomeTutor />} />
+                <Route path="/post-tutor-profile" element={<PostTutorProfile />} />
                 <Route path="/tutor-submitted" element={<TutorSubmitted />} />
 
                 {/* Role Protected Dashboards */}
