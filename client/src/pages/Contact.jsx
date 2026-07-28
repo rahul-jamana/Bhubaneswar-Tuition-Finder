@@ -33,7 +33,7 @@ const Contact = () => {
   return (
     <div className="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-12 bg-slate-50 dark:bg-slate-950 transition-colors">
       <div className="text-center space-y-3">
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-indigo-600 dark:text-indigo-400">Contact Our Team</h1>
+        <h1 className="text-4xl sm:text-5xl font-extrabold text-teal-600 dark:text-teal-400">Contact Our Team</h1>
         <p className="max-w-lg mx-auto text-sm text-slate-500">Reach out for platform feedback, inquiries, or support assistance</p>
       </div>
 
@@ -51,7 +51,7 @@ const Contact = () => {
               <p className="text-sm text-slate-500">Thank you. Our support coordinators will get back to you within 24 hours.</p>
               <button 
                 onClick={() => setSubmitted(false)}
-                className="mt-4 px-4 py-2 bg-indigo-600 text-white rounded-lg text-xs font-bold"
+                className="mt-4 px-4 py-2 bg-teal-600 text-white rounded-lg text-xs font-bold"
               >
                 Send Another Message
               </button>
@@ -110,7 +110,7 @@ const Contact = () => {
               <button
                 type="submit"
                 disabled={submitting}
-                className="flex items-center justify-center gap-1.5 px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 text-white font-bold rounded-xl text-xs shadow transition ml-auto"
+                className="flex items-center justify-center gap-1.5 px-6 py-2.5 bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 text-white font-bold rounded-xl text-xs shadow transition ml-auto"
               >
                 <Send className="w-4 h-4" />
                 {submitting ? 'Sending...' : 'Send Message'}
@@ -125,15 +125,15 @@ const Contact = () => {
             <h3 className="text-lg font-bold">Office Head Office</h3>
             <div className="space-y-3 text-sm text-slate-600 dark:text-slate-400">
               <p className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-indigo-600" />
+                <MapPin className="w-4 h-4 text-teal-600" />
                 <span>Infocity Road, Patia, Bhubaneswar, Odisha, 751024</span>
               </p>
               <p className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-indigo-600" />
+                <Phone className="w-4 h-4 text-teal-600" />
                 <span>+91 94391 23456</span>
               </p>
               <p className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-indigo-600" />
+                <Mail className="w-4 h-4 text-teal-600" />
                 <span>support@bhubaneswartuitionfinder.com</span>
               </p>
             </div>
@@ -148,7 +148,7 @@ const Contact = () => {
               <Marker position={OFFICE_LOCATION} icon={officeIcon}>
                 <Popup>
                   <div className="text-xs font-semibold">
-                    <p className="font-bold text-indigo-600">Bhubaneswar Tuitions HQ</p>
+                    <p className="font-bold text-teal-600">Bhubaneswar Tuitions HQ</p>
                     <p className="text-slate-500">Patia Infocity Road</p>
                   </div>
                 </Popup>

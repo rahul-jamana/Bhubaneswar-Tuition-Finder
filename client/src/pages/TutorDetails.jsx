@@ -129,7 +129,7 @@ const TutorDetails = () => {
   if (loading) {
     return (
       <div className="flex items-center justify-center min-h-[calc(100vh-4rem)]">
-        <div className="w-16 h-16 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin"></div>
+        <div className="w-16 h-16 border-4 border-teal-200 border-t-teal-600 rounded-full animate-spin"></div>
       </div>
     );
   }
@@ -139,7 +139,7 @@ const TutorDetails = () => {
       <div className="text-center py-16 max-w-md mx-auto space-y-4">
         <h2 className="text-2xl font-bold">Tutor Profile Not Found</h2>
         <p className="text-slate-500">The profile you are looking for may have been removed or does not exist.</p>
-        <Link to="/search" className="inline-block px-4 py-2 bg-indigo-600 text-white font-semibold rounded-lg">Back to Search</Link>
+        <Link to="/search" className="inline-block px-4 py-2 bg-teal-600 text-white font-semibold rounded-lg">Back to Search</Link>
       </div>
     );
   }
@@ -176,10 +176,10 @@ const TutorDetails = () => {
               {user?.role === 'student' && (
                 <button
                   onClick={handleToggleFavorite}
-                  className={`p-2.5 border rounded-xl transition ${isFavorited() ? 'bg-indigo-50 border-indigo-200 text-indigo-600 dark:bg-indigo-950 dark:border-indigo-850' : 'bg-white hover:bg-slate-50 dark:bg-slate-900 dark:hover:bg-slate-800'}`}
+                  className={`p-2.5 border rounded-xl transition ${isFavorited() ? 'bg-teal-50 border-teal-200 text-teal-600 dark:bg-teal-950 dark:border-teal-850' : 'bg-white hover:bg-slate-50 dark:bg-slate-900 dark:hover:bg-slate-800'}`}
                   aria-label="Add to favorites"
                 >
-                  <Heart className={`w-5 h-5 ${isFavorited() ? 'fill-indigo-600 text-indigo-600' : 'text-slate-500'}`} />
+                  <Heart className={`w-5 h-5 ${isFavorited() ? 'fill-teal-600 text-teal-600' : 'text-slate-500'}`} />
                 </button>
               )}
               
@@ -195,7 +195,7 @@ const TutorDetails = () => {
                   }
                   setShowBookingModal(true);
                 }}
-                className="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold rounded-xl shadow-md transition flex items-center gap-1.5"
+                className="px-6 py-2.5 bg-teal-600 hover:bg-teal-700 text-white text-sm font-bold rounded-xl shadow-md transition flex items-center gap-1.5"
               >
                 <Calendar className="w-4 h-4" />
                 Book Free Demo
@@ -206,7 +206,7 @@ const TutorDetails = () => {
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-semibold text-slate-600 dark:text-slate-400 border-t border-b border-slate-100 dark:border-slate-800 py-3">
             <span className="flex items-center gap-0.5 text-amber-500"><Star className="w-4 h-4 fill-amber-500 text-amber-500" /> {tutor.rating || 'New'} ({tutor.reviewsCount} reviews)</span>
             <span>&bull;</span>
-            <span>Fees: <span className="text-indigo-600 dark:text-indigo-400">INR {tutor.fees}/month</span></span>
+            <span>Fees: <span className="text-teal-600 dark:text-teal-400">INR {tutor.fees}/month</span></span>
             <span>&bull;</span>
             <span className="flex items-center gap-0.5"><MapPin className="w-4 h-4 text-slate-400" /> {tutor.area}</span>
             <span>&bull;</span>
@@ -219,7 +219,7 @@ const TutorDetails = () => {
               href={`tel:${tutor.phone}`}
               className="flex items-center gap-1.5 px-4 py-2 border rounded-lg text-xs font-bold bg-white hover:bg-slate-50 dark:bg-slate-900 dark:hover:bg-slate-800 transition"
             >
-              <Phone className="w-4.5 h-4.5 text-indigo-600" />
+              <Phone className="w-4.5 h-4.5 text-teal-600" />
               Call Tutor
             </a>
             
@@ -244,7 +244,7 @@ const TutorDetails = () => {
           
           {/* Bio / Bio details */}
           <div className="p-6 border rounded-2xl glass-card space-y-4">
-            <h2 className="text-xl font-bold flex items-center gap-2"><Award className="w-5 h-5 text-indigo-600" /> About Tutor & Bio</h2>
+            <h2 className="text-xl font-bold flex items-center gap-2"><Award className="w-5 h-5 text-teal-600" /> About Tutor & Bio</h2>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed whitespace-pre-line">
               {tutor.bio || 'This tutor has not updated their detailed bio description yet.'}
             </p>
@@ -268,7 +268,7 @@ const TutorDetails = () => {
 
           {/* Location Map */}
           <div className="p-6 border rounded-2xl glass-card space-y-4">
-            <h2 className="text-xl font-bold flex items-center gap-2"><MapPin className="w-5 h-5 text-indigo-600" /> Map Location</h2>
+            <h2 className="text-xl font-bold flex items-center gap-2"><MapPin className="w-5 h-5 text-teal-600" /> Map Location</h2>
             <p className="text-xs text-slate-500">Centered in {tutor.area}, Bhubaneswar. Exact address provided upon booking approval.</p>
             <div className="h-[250px] border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow">
               <MapContainer center={[tutor.latitude || 20.2961, tutor.longitude || 85.8245]} zoom={14} scrollWheelZoom={false}>
@@ -279,7 +279,7 @@ const TutorDetails = () => {
                 <Marker position={[tutor.latitude || 20.2961, tutor.longitude || 85.8245]} icon={customIcon}>
                   <Popup>
                     <div className="text-xs font-semibold">
-                      <p className="font-bold text-indigo-600">{tutor.name}</p>
+                      <p className="font-bold text-teal-600">{tutor.name}</p>
                       <p className="text-slate-500">{tutor.area}</p>
                     </div>
                   </Popup>
@@ -299,7 +299,7 @@ const TutorDetails = () => {
                 <span className="text-slate-500 font-semibold">Teaching Modes</span>
                 <div className="flex gap-1.5 font-bold uppercase text-[10px]">
                   {tutor.teachingMode.map(m => (
-                    <span key={m} className="px-2 py-0.5 bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-400 rounded border border-indigo-200/20">{m}</span>
+                    <span key={m} className="px-2 py-0.5 bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-400 rounded border border-teal-200/20">{m}</span>
                   ))}
                 </div>
               </li>
@@ -323,7 +323,7 @@ const TutorDetails = () => {
           {/* Add Review Panel */}
           {user?.role === 'student' && (
             <div className="p-6 border rounded-2xl glass-card space-y-4">
-              <h2 className="text-lg font-bold flex items-center gap-1.5"><Sparkles className="w-5 h-5 text-indigo-600 animate-float" /> Leave a Review</h2>
+              <h2 className="text-lg font-bold flex items-center gap-1.5"><Sparkles className="w-5 h-5 text-teal-600 animate-float" /> Leave a Review</h2>
               <form onSubmit={handleReviewSubmit} className="space-y-3 text-sm">
                 <div className="space-y-1">
                   <label className="text-xs font-semibold block">Select Rating</label>
@@ -356,7 +356,7 @@ const TutorDetails = () => {
                 <button
                   type="submit"
                   disabled={reviewSubmitting}
-                  className="flex items-center justify-center gap-1.5 w-full py-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 text-white font-bold rounded-xl text-xs transition shadow"
+                  className="flex items-center justify-center gap-1.5 w-full py-2 bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 text-white font-bold rounded-xl text-xs transition shadow"
                 >
                   <Send className="w-3.5 h-3.5" />
                   {reviewSubmitting ? 'Posting...' : 'Submit Review'}
@@ -494,7 +494,7 @@ const TutorDetails = () => {
               <button
                 type="submit"
                 disabled={bookingSubmitting}
-                className="w-full py-2.5 mt-2 bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 text-white font-bold rounded-xl transition shadow"
+                className="w-full py-2.5 mt-2 bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 text-white font-bold rounded-xl transition shadow"
               >
                 {bookingSubmitting ? 'Submitting request...' : 'Confirm Demo Booking'}
               </button>

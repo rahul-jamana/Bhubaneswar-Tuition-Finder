@@ -106,8 +106,8 @@ const SearchTutors = () => {
       {/* 1. Filter Panel (Left) */}
       <aside className={`w-full lg:w-[350px] lg:border-r border-slate-200 dark:border-slate-800 p-6 space-y-6 shrink-0 bg-white/60 dark:bg-slate-900/60 backdrop-blur-md z-20 ${showFiltersMobile ? 'block' : 'hidden lg:block'}`}>
         <div className="flex items-center justify-between">
-          <h2 className="text-lg font-bold flex items-center gap-1.5"><SlidersHorizontal className="w-5 h-5 text-indigo-600" /> Filters</h2>
-          <button onClick={handleClearFilters} className="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Reset All</button>
+          <h2 className="text-lg font-bold flex items-center gap-1.5"><SlidersHorizontal className="w-5 h-5 text-teal-600" /> Filters</h2>
+          <button onClick={handleClearFilters} className="text-xs font-semibold text-teal-600 dark:text-teal-400 hover:underline">Reset All</button>
         </div>
 
         <form onSubmit={handleApplyFilters} className="space-y-4 text-sm">
@@ -237,7 +237,7 @@ const SearchTutors = () => {
 
           <button
             type="submit"
-            className="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl transition"
+            className="w-full py-2.5 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-xl transition"
           >
             Apply Filters
           </button>
@@ -248,7 +248,7 @@ const SearchTutors = () => {
       <div className="lg:hidden flex items-center justify-between p-4 border-b border-slate-250 dark:border-slate-850 bg-white dark:bg-slate-900 w-full z-20">
         <button 
           onClick={() => setShowFiltersMobile(!showFiltersMobile)}
-          className="flex items-center gap-1.5 text-xs font-bold text-indigo-600"
+          className="flex items-center gap-1.5 text-xs font-bold text-teal-600"
         >
           <SlidersHorizontal className="w-4 h-4" />
           {showFiltersMobile ? 'Hide Filters' : 'Show Filters'}
@@ -274,7 +274,7 @@ const SearchTutors = () => {
             <BookOpen className="w-12 h-12 text-slate-400 mx-auto animate-float" />
             <h3 className="text-lg font-bold">No Tutors Match Filters</h3>
             <p className="text-sm text-slate-500 dark:text-slate-400">Try relaxing your subjects, boards, or location constraints to view more results.</p>
-            <button onClick={handleClearFilters} className="mt-2 px-4 py-2 text-xs font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-lg">Clear All Filters</button>
+            <button onClick={handleClearFilters} className="mt-2 px-4 py-2 text-xs font-semibold text-white bg-teal-600 hover:bg-teal-700 rounded-lg">Clear All Filters</button>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-4">
@@ -282,7 +282,7 @@ const SearchTutors = () => {
               <div 
                 key={tutor._id} 
                 onClick={() => handleCardClick(tutor)}
-                className="p-5 border border-slate-200 dark:border-slate-800 rounded-xl glass-card hover:border-indigo-500/50 hover:shadow-md cursor-pointer transition flex gap-4"
+                className="p-5 border border-slate-200 dark:border-slate-800 rounded-xl glass-card hover:border-teal-500/50 hover:shadow-md cursor-pointer transition flex gap-4"
               >
                 <img
                   src={tutor.photo || 'https://cdn-icons-png.flaticon.com/512/3135/3135715.png'}
@@ -296,7 +296,7 @@ const SearchTutors = () => {
                       <div className="flex items-center gap-1.5 flex-wrap">
                         <h3 className="font-bold text-sm text-slate-900 dark:text-white truncate">{tutor.name}</h3>
                         {tutor.recommendationScore && tutor.recommendationScore > 50 && (
-                          <span className="px-1.5 py-0.5 text-[9px] font-bold text-indigo-700 bg-indigo-50 border border-indigo-200/50 dark:text-indigo-300 dark:bg-indigo-950/30 dark:border-indigo-900/30 rounded-full">Top Match</span>
+                          <span className="px-1.5 py-0.5 text-[9px] font-bold text-teal-700 bg-teal-50 border border-teal-200/50 dark:text-teal-300 dark:bg-teal-950/30 dark:border-teal-900/30 rounded-full">Top Match</span>
                         )}
                       </div>
                       <p className="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-0.5 mt-0.5"><GraduationCap className="w-3.5 h-3.5" /> {tutor.qualification}</p>
@@ -313,7 +313,7 @@ const SearchTutors = () => {
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold pt-1 border-t border-slate-100 dark:border-slate-800/50">
                     <span className="flex items-center gap-0.5 text-amber-500"><Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500 font-bold" /> {tutor.rating || 'New'}</span>
                     <span>&bull;</span>
-                    <span className="text-indigo-600 dark:text-indigo-400">INR {tutor.fees}/mo</span>
+                    <span className="text-teal-600 dark:text-teal-400">INR {tutor.fees}/mo</span>
                     <span>&bull;</span>
                     <span className="text-slate-500 flex items-center gap-0.5"><MapPin className="w-3 h-3 text-slate-400" /> {tutor.area}</span>
                   </div>
@@ -321,7 +321,7 @@ const SearchTutors = () => {
                   <div className="pt-2 flex justify-end">
                     <Link 
                       to={`/tutor/${tutor._id}`} 
-                      className="px-3.5 py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 text-xs font-bold rounded-lg transition"
+                      className="px-3.5 py-1.5 bg-teal-50 hover:bg-teal-100 text-teal-700 text-xs font-bold rounded-lg transition"
                     >
                       View Profile
                     </Link>
@@ -349,13 +349,13 @@ const SearchTutors = () => {
             >
               <Popup>
                 <div className="text-xs font-semibold space-y-1.5 p-1">
-                  <p className="font-bold text-indigo-600 text-sm">{t.name}</p>
+                  <p className="font-bold text-teal-600 text-sm">{t.name}</p>
                   <p className="text-slate-500 flex items-center gap-0.5"><MapPin className="w-3.5 h-3.5 text-slate-400" /> {t.area}</p>
                   <p className="text-slate-500">Fees: INR {t.fees}/month</p>
                   <div className="flex gap-1 flex-wrap mt-1">
                     {t.subjects.slice(0, 2).map(s => <span key={s} className="px-1 text-[9px] bg-slate-100 text-slate-600 rounded">{s}</span>)}
                   </div>
-                  <Link to={`/tutor/${t._id}`} className="block text-center mt-2 px-2 py-1 bg-indigo-600 text-white font-bold rounded text-[10px] hover:bg-indigo-700">View Full Profile</Link>
+                  <Link to={`/tutor/${t._id}`} className="block text-center mt-2 px-2 py-1 bg-teal-600 text-white font-bold rounded text-[10px] hover:bg-teal-700">View Full Profile</Link>
                 </div>
               </Popup>
             </Marker>

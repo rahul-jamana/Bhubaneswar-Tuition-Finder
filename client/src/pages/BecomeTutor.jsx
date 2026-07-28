@@ -205,7 +205,7 @@ const BecomeTutor = () => {
     <div className="min-h-screen bg-white text-slate-900 transition-colors py-12 px-4 sm:px-6 lg:px-8">
       {/* 1. Header Banner */}
       <div className="max-w-4xl mx-auto text-center space-y-4 mb-12">
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-blue-600 tracking-tight">Become a Tutor in Bhubaneswar</h1>
+        <h1 className="text-4xl sm:text-5xl font-extrabold text-teal-600 tracking-tight">Become a Tutor in Bhubaneswar</h1>
         <p className="max-w-xl mx-auto text-slate-500 text-sm sm:text-base">
           Create your tutor profile, submit qualifications, verify location on our map, and start receiving direct student enquiries.
         </p>
@@ -223,7 +223,7 @@ const BecomeTutor = () => {
           <button
             key={step.id}
             onClick={() => setSection(step.id)}
-            className={`pb-3 px-4 border-b-2 transition ${section === step.id ? 'border-blue-600 text-blue-600 font-bold' : 'border-transparent text-slate-400'}`}
+            className={`pb-3 px-4 border-b-2 transition ${section === step.id ? 'border-teal-600 text-teal-600 font-bold' : 'border-transparent text-slate-400'}`}
           >
             {step.label}
           </button>
@@ -236,7 +236,7 @@ const BecomeTutor = () => {
         {/* Section 1: Personal Info */}
         {section === 'personal' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><User className="w-5 h-5" /> 1. Personal Information</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><User className="w-5 h-5" /> 1. Personal Information</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="space-y-1.5">
                 <label className="font-semibold block">Full Name *</label>
@@ -245,7 +245,7 @@ const BecomeTutor = () => {
                   type="text"
                   required
                   placeholder="Prof. Ashutosh Dash"
-                  className={`w-full px-3 py-2 border rounded-xl bg-slate-50/50 ${formErrors.name ? 'border-red-500 ring-1 ring-red-500' : 'border-slate-200 focus:ring-blue-500'}`}
+                  className={`w-full px-3 py-2 border rounded-xl bg-slate-50/50 ${formErrors.name ? 'border-red-500 ring-1 ring-red-500' : 'border-slate-200 focus:ring-teal-500'}`}
                   value={formData.name}
                   onChange={handleInputChange}
                 />
@@ -308,7 +308,7 @@ const BecomeTutor = () => {
                 </div>
                 
                 <div>
-                  <label className="flex items-center gap-1.5 px-4 py-2 border rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-50 transition border-blue-200 text-blue-600">
+                  <label className="flex items-center gap-1.5 px-4 py-2 border rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-50 transition border-teal-200 text-teal-600">
                     <Upload className="w-4 h-4" />
                     Select Image
                     <input
@@ -328,7 +328,7 @@ const BecomeTutor = () => {
               <button
                 type="button"
                 onClick={() => setSection('professional')}
-                className="flex items-center gap-1 px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow-sm"
+                className="flex items-center gap-1 px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow-sm"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -340,7 +340,7 @@ const BecomeTutor = () => {
         {/* Section 2: Professional Details */}
         {section === 'professional' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><GraduationCap className="w-5 h-5" /> 2. Professional Information</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><GraduationCap className="w-5 h-5" /> 2. Professional Information</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="space-y-1.5">
                 <label className="font-semibold block">Highest Qualification *</label>
@@ -404,7 +404,7 @@ const BecomeTutor = () => {
               <button
                 type="button"
                 onClick={() => setSection('teaching')}
-                className="flex items-center gap-1 px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow-sm"
+                className="flex items-center gap-1 px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow-sm"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -416,7 +416,7 @@ const BecomeTutor = () => {
         {/* Section 3: Teaching Details */}
         {section === 'teaching' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><BookOpen className="w-5 h-5" /> 3. Teaching Details</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><BookOpen className="w-5 h-5" /> 3. Teaching Details</h2>
             
             <div className="space-y-4 text-sm">
               {/* Subjects Multi Select */}
@@ -428,7 +428,7 @@ const BecomeTutor = () => {
                       key={sub}
                       type="button"
                       onClick={() => handleToggleArray(sub, 'subjects')}
-                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.subjects.includes(sub) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
+                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.subjects.includes(sub) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
                     >
                       {sub}
                     </button>
@@ -446,7 +446,7 @@ const BecomeTutor = () => {
                       key={c}
                       type="button"
                       onClick={() => handleToggleArray(c, 'classes')}
-                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.classes.includes(c) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
+                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.classes.includes(c) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
                     >
                       {c}
                     </button>
@@ -466,7 +466,7 @@ const BecomeTutor = () => {
                         value={board}
                         checked={formData.boards.includes(board)}
                         onChange={(e) => handleToggleArray(board, 'boards')}
-                        className="rounded text-blue-600 border-slate-350 focus:ring-blue-500"
+                        className="rounded text-teal-600 border-slate-350 focus:ring-teal-500"
                       />
                       <span>{board}</span>
                     </label>
@@ -486,7 +486,7 @@ const BecomeTutor = () => {
                         value={mode.toLowerCase()}
                         checked={formData.teachingMode.includes(mode.toLowerCase())}
                         onChange={(e) => handleToggleArray(mode.toLowerCase(), 'teachingMode')}
-                        className="rounded text-blue-600 border-slate-350 focus:ring-blue-500"
+                        className="rounded text-teal-600 border-slate-350 focus:ring-teal-500"
                       />
                       <span>{mode}</span>
                     </label>
@@ -519,7 +519,7 @@ const BecomeTutor = () => {
               <button
                 type="button"
                 onClick={() => setSection('location')}
-                className="flex items-center gap-1 px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow-sm"
+                className="flex items-center gap-1 px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow-sm"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -531,7 +531,7 @@ const BecomeTutor = () => {
         {/* Section 4: Location & dragger Map */}
         {section === 'location' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><MapPin className="w-5 h-5" /> 4. Location Details</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><MapPin className="w-5 h-5" /> 4. Location Details</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
               <div className="space-y-1.5">
@@ -602,7 +602,7 @@ const BecomeTutor = () => {
 
             {/* Interactive Draggable Leaflet Map */}
             <div className="space-y-2 pt-2 border-t border-slate-100">
-              <label className="text-sm font-semibold block flex items-center gap-1.5"><Map className="w-4 h-4 text-blue-600" /> Draggable Marker: Drag Pin to Set Address Location *</label>
+              <label className="text-sm font-semibold block flex items-center gap-1.5"><Map className="w-4 h-4 text-teal-600" /> Draggable Marker: Drag Pin to Set Address Location *</label>
               <div className="h-[280px] border rounded-2xl overflow-hidden shadow">
                 <MapContainer center={[formData.latitude, formData.longitude]} zoom={13} scrollWheelZoom={false}>
                   <TileLayer
@@ -617,7 +617,7 @@ const BecomeTutor = () => {
                     icon={bluePinIcon}
                   >
                     <Popup>
-                      <div className="text-xs font-semibold text-blue-600">
+                      <div className="text-xs font-semibold text-teal-600">
                         Draggable Marker<br/>Drag to set coordinates.
                       </div>
                     </Popup>
@@ -637,7 +637,7 @@ const BecomeTutor = () => {
               <button
                 type="button"
                 onClick={() => setSection('pricing')}
-                className="flex items-center gap-1 px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow-sm"
+                className="flex items-center gap-1 px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow-sm"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -649,7 +649,7 @@ const BecomeTutor = () => {
         {/* Section 5: Pricing, Availability, Docs & Verification */}
         {section === 'pricing' && (
           <div className="space-y-6 text-sm">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><DollarSign className="w-5 h-5" /> 5. Pricing, Availability & Documents</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><DollarSign className="w-5 h-5" /> 5. Pricing, Availability & Documents</h2>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="space-y-1.5">
@@ -693,7 +693,7 @@ const BecomeTutor = () => {
                       key={day}
                       type="button"
                       onClick={() => handleToggleArray(day, 'availabilityDays')}
-                      className={`px-2.5 py-1.5 border rounded-lg transition ${formData.availabilityDays.includes(day) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-550'}`}
+                      className={`px-2.5 py-1.5 border rounded-lg transition ${formData.availabilityDays.includes(day) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-550'}`}
                     >
                       {day}
                     </button>
@@ -718,7 +718,7 @@ const BecomeTutor = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-100">
               {/* Certificate */}
               <div className="space-y-2">
-                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-blue-600" /> Qualification Certificate *</label>
+                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-teal-600" /> Qualification Certificate *</label>
                 <div className="border border-dashed border-slate-200 p-4 rounded-xl text-center space-y-3 bg-slate-50/30">
                   {previews.certificate ? (
                     <div className="relative inline-block w-28 h-20 border rounded overflow-hidden">
@@ -742,7 +742,7 @@ const BecomeTutor = () => {
 
               {/* ID Proof */}
               <div className="space-y-2">
-                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-blue-600" /> Aadhaar / ID Proof Document *</label>
+                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-teal-600" /> Aadhaar / ID Proof Document *</label>
                 <div className="border border-dashed border-slate-200 p-4 rounded-xl text-center space-y-3 bg-slate-50/30">
                   {previews.idProof ? (
                     <div className="relative inline-block w-28 h-20 border rounded overflow-hidden">
@@ -787,7 +787,7 @@ const BecomeTutor = () => {
                 <button
                   type="button"
                   onClick={() => setShowPreviewModal(true)}
-                  className="flex items-center gap-1 px-4 py-2.5 border border-slate-200 text-blue-600 font-bold rounded-xl text-xs hover:bg-blue-50 transition shadow-sm"
+                  className="flex items-center gap-1 px-4 py-2.5 border border-slate-200 text-teal-600 font-bold rounded-xl text-xs hover:bg-teal-50 transition shadow-sm"
                 >
                   <Eye className="w-4 h-4" />
                   Preview Profile
@@ -796,7 +796,7 @@ const BecomeTutor = () => {
                   type="button"
                   disabled={loading}
                   onClick={handleSubmit}
-                  className="flex items-center gap-1 px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 disabled:bg-blue-400 shadow-md transition duration-150"
+                  className="flex items-center gap-1 px-5 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 disabled:bg-teal-400 shadow-md transition duration-150"
                 >
                   {loading ? 'Submitting Application...' : 'Submit for Verification'}
                   <Send className="w-4 h-4" />
@@ -818,7 +818,7 @@ const BecomeTutor = () => {
               <X className="w-5 h-5" />
             </button>
 
-            <h3 className="text-lg font-bold border-b pb-2 mb-4 text-blue-600 flex items-center gap-1.5"><Sparkles className="w-5 h-5 animate-float" /> Tutor Card Preview</h3>
+            <h3 className="text-lg font-bold border-b pb-2 mb-4 text-teal-600 flex items-center gap-1.5"><Sparkles className="w-5 h-5 animate-float" /> Tutor Card Preview</h3>
             
             {/* Tutor card mockup */}
             <div className="p-5 border rounded-xl bg-slate-50 flex gap-4">
@@ -839,7 +839,7 @@ const BecomeTutor = () => {
                 
                 {formData.subjects.length > 0 ? (
                   <div className="flex flex-wrap gap-1">
-                    {formData.subjects.map(s => <span key={s} className="px-1.5 py-0.5 bg-blue-50 text-blue-600 rounded text-[9px] font-bold">{s}</span>)}
+                    {formData.subjects.map(s => <span key={s} className="px-1.5 py-0.5 bg-teal-50 text-teal-600 rounded text-[9px] font-bold">{s}</span>)}
                   </div>
                 ) : (
                   <p className="italic text-slate-400">No subjects chosen yet</p>
@@ -847,7 +847,7 @@ const BecomeTutor = () => {
 
                 <div className="flex items-center justify-between pt-2 border-t border-slate-200/50 mt-2 font-bold text-[10px]">
                   <span className="text-amber-500 flex items-center gap-0.5"><Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" /> New</span>
-                  <span className="text-indigo-600">INR {formData.fees || '0'}/mo</span>
+                  <span className="text-teal-600">INR {formData.fees || '0'}/mo</span>
                   <span className="text-slate-500 flex items-center gap-0.5"><MapPin className="w-3 h-3" /> {formData.area}</span>
                 </div>
               </div>
@@ -857,7 +857,7 @@ const BecomeTutor = () => {
               <button
                 type="button"
                 onClick={() => setShowPreviewModal(false)}
-                className="px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs shadow hover:bg-blue-700"
+                className="px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs shadow hover:bg-teal-700"
               >
                 Close Preview
               </button>

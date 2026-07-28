@@ -115,7 +115,7 @@ const AdminDashboard = () => {
           </div>
           <div className="p-5 border rounded-2xl glass-card text-center space-y-1 shadow-sm">
             <span className="text-[10px] uppercase font-bold text-slate-400">Verified Tutors</span>
-            <p className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">{stats.tutors?.verified || 0}</p>
+            <p className="text-3xl font-extrabold text-teal-600 dark:text-teal-400">{stats.tutors?.verified || 0}</p>
           </div>
           <div className="p-5 border rounded-2xl glass-card text-center space-y-1 shadow-sm">
             <span className="text-[10px] uppercase font-bold text-slate-400">Registered Students</span>
@@ -275,7 +275,7 @@ const AdminDashboard = () => {
                         <div className="flex items-center gap-2">
                           <span className="font-bold text-slate-800 dark:text-slate-200">From: {rev.student?.name}</span>
                           <span className="text-slate-400">&bull;</span>
-                          <span className="font-bold text-indigo-600">To: {rev.tutor?.name}</span>
+                          <span className="font-bold text-teal-600">To: {rev.tutor?.name}</span>
                         </div>
                         <div className="flex gap-0.5 text-amber-500">
                           {[1, 2, 3, 4, 5].map(s => (

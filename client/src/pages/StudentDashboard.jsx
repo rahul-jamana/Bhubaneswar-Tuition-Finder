@@ -104,7 +104,7 @@ const StudentDashboard = () => {
       pending: 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/30 dark:text-amber-300 dark:border-amber-900/30',
       approved: 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/30 dark:text-emerald-300 dark:border-emerald-900/30',
       rejected: 'bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-950/30 dark:text-rose-300 dark:border-rose-900/30',
-      completed: 'bg-indigo-50 text-indigo-800 border-indigo-200 dark:bg-indigo-950/30 dark:text-indigo-300 dark:border-indigo-900/30'
+      completed: 'bg-teal-50 text-teal-800 border-teal-200 dark:bg-teal-950/30 dark:text-teal-300 dark:border-teal-900/30'
     };
 
     return (
@@ -135,7 +135,7 @@ const StudentDashboard = () => {
 
           <button
             onClick={() => setActiveTab('bookings')}
-            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'bookings' ? 'bg-indigo-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
+            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'bookings' ? 'bg-teal-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
           >
             <Calendar className="w-4.5 h-4.5" />
             Demo Bookings
@@ -143,7 +143,7 @@ const StudentDashboard = () => {
           
           <button
             onClick={() => setActiveTab('favorites')}
-            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'favorites' ? 'bg-indigo-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
+            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'favorites' ? 'bg-teal-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
           >
             <Heart className="w-4.5 h-4.5" />
             Favorite Tutors
@@ -151,7 +151,7 @@ const StudentDashboard = () => {
 
           <button
             onClick={() => setActiveTab('settings')}
-            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'settings' ? 'bg-indigo-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
+            className={`w-full flex items-center gap-2 px-4 py-2.5 text-sm font-bold rounded-xl transition ${activeTab === 'settings' ? 'bg-teal-600 text-white shadow' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400'}`}
           >
             <Settings className="w-4.5 h-4.5" />
             Profile Settings
@@ -166,7 +166,7 @@ const StudentDashboard = () => {
             <div className="p-6 border rounded-2xl glass-card space-y-6 shadow">
               <div className="border-b pb-3 flex justify-between items-center">
                 <h1 className="text-xl font-bold">Requested Demo Classes</h1>
-                <Link to="/search" className="px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold rounded-lg shadow-sm">Find More Tutors</Link>
+                <Link to="/search" className="px-3.5 py-1.5 bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold rounded-lg shadow-sm">Find More Tutors</Link>
               </div>
 
               {loadingBookings ? (
@@ -194,14 +194,14 @@ const StudentDashboard = () => {
                             <h3 className="font-bold text-sm">{booking.tutor?.name}</h3>
                             {getStatusBadge(booking.status)}
                           </div>
-                          <p className="text-xs font-semibold text-indigo-600 dark:text-indigo-400">
+                          <p className="text-xs font-semibold text-teal-600 dark:text-teal-400">
                             {booking.subject} &bull; {booking.class}
                           </p>
                           <p className="text-xs text-slate-500">
                             Date: {new Date(booking.preferredDate).toLocaleDateString()} &bull; Time: {booking.preferredTime}
                           </p>
                           {booking.tutorNotes && (
-                            <p className="text-[11px] text-indigo-500 font-medium">Tutor reply: "{booking.tutorNotes}"</p>
+                            <p className="text-[11px] text-teal-500 font-medium">Tutor reply: "{booking.tutorNotes}"</p>
                           )}
                         </div>
                       </div>
@@ -252,7 +252,7 @@ const StudentDashboard = () => {
                         <h4 className="font-bold text-sm truncate">{tutor.name}</h4>
                         <p className="text-[10px] text-slate-500 truncate">{tutor.qualification}</p>
                         <div className="flex items-center gap-1.5 text-[10px] font-semibold">
-                          <span className="text-indigo-600 dark:text-indigo-400">INR {tutor.fees}/mo</span>
+                          <span className="text-teal-600 dark:text-teal-400">INR {tutor.fees}/mo</span>
                           <span>&bull;</span>
                           <span className="text-slate-400">{tutor.area}</span>
                         </div>
@@ -265,7 +265,7 @@ const StudentDashboard = () => {
                           </button>
                           <Link
                             to={`/tutor/${tutor._id}`}
-                            className="px-2.5 py-1 text-[10px] bg-indigo-600 text-white rounded font-bold"
+                            className="px-2.5 py-1 text-[10px] bg-teal-600 text-white rounded font-bold"
                           >
                             Profile
                           </Link>
@@ -292,7 +292,7 @@ const StudentDashboard = () => {
                   />
                   <div>
                     <label className="flex items-center gap-1.5 px-4 py-2 border rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-900/50">
-                      <Upload className="w-4 h-4 text-indigo-600" />
+                      <Upload className="w-4 h-4 text-teal-600" />
                       Upload Photo
                       <input
                         type="file"
@@ -391,7 +391,7 @@ const StudentDashboard = () => {
                 <button
                   type="submit"
                   disabled={profileSaving}
-                  className="flex items-center justify-center gap-1.5 px-6 py-2.5 bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 text-white font-bold rounded-xl text-xs shadow transition ml-auto"
+                  className="flex items-center justify-center gap-1.5 px-6 py-2.5 bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 text-white font-bold rounded-xl text-xs shadow transition ml-auto"
                 >
                   <Save className="w-4 h-4" />
                   {profileSaving ? 'Saving Changes...' : 'Save Profile'}

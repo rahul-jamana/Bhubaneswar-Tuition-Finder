@@ -5,7 +5,7 @@ const About = () => {
   return (
     <div className="max-w-5xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-12 bg-slate-50 dark:bg-slate-950 transition-colors">
       <div className="text-center space-y-3">
-        <h1 className="text-4xl sm:text-5xl font-extrabold text-indigo-600 dark:text-indigo-400">Our Story & Mission</h1>
+        <h1 className="text-4xl sm:text-5xl font-extrabold text-teal-600 dark:text-teal-400">Our Story & Mission</h1>
         <p className="max-w-lg mx-auto text-sm sm:text-base text-slate-500">Empowering student success across Bhubaneswar since 2026</p>
       </div>
 
@@ -20,15 +20,15 @@ const About = () => {
             Our platform provides a secure, fully mapped, and review-backed directory connecting students directly with verified instructors. By removing middlemen agencies and introducing interactive map searches, we save time and money for families.
           </p>
         </div>
-        <div className="h-[250px] border rounded-2xl glass-card flex items-center justify-center p-8 text-center bg-indigo-500/5 select-none animate-float">
-          <BookOpen className="w-24 h-24 text-indigo-600/30" />
+        <div className="h-[250px] border rounded-2xl glass-card flex items-center justify-center p-8 text-center bg-teal-500/5 select-none animate-float">
+          <BookOpen className="w-24 h-24 text-teal-600/30" />
         </div>
       </section>
 
       {/* Value props */}
       <section className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
         <div className="space-y-3 p-5 border rounded-xl glass-card">
-          <div className="w-10 h-10 bg-indigo-100 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 rounded-lg flex items-center justify-center mx-auto">
+          <div className="w-10 h-10 bg-teal-100 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400 rounded-lg flex items-center justify-center mx-auto">
             <Compass className="w-5 h-5" />
           </div>
           <h3 className="font-bold text-base">Local Focus</h3>

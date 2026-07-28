@@ -13,14 +13,14 @@ const Toast = () => {
     success: 'bg-emerald-50 border-emerald-200 text-emerald-800 dark:bg-emerald-950/30 dark:border-emerald-800/30 dark:text-emerald-300',
     error: 'bg-rose-50 border-rose-200 text-rose-800 dark:bg-rose-950/30 dark:border-rose-800/30 dark:text-rose-300',
     warning: 'bg-amber-50 border-amber-200 text-amber-800 dark:bg-amber-950/30 dark:border-amber-800/30 dark:text-amber-300',
-    info: 'bg-indigo-50 border-indigo-200 text-indigo-800 dark:bg-indigo-950/30 dark:border-indigo-800/30 dark:text-indigo-300'
+    info: 'bg-teal-50 border-teal-200 text-teal-800 dark:bg-teal-950/30 dark:border-teal-800/30 dark:text-teal-300'
   };
 
   const icons = {
     success: <CheckCircle className="w-5 h-5 text-emerald-600 dark:text-emerald-400" />,
     error: <AlertCircle className="w-5 h-5 text-rose-600 dark:text-rose-400" />,
     warning: <AlertTriangle className="w-5 h-5 text-amber-600 dark:text-amber-400" />,
-    info: <Info className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+    info: <Info className="w-5 h-5 text-teal-600 dark:text-teal-400" />
   };
 
   return (

@@ -57,7 +57,7 @@ const StudentRegister = () => {
     <div className="flex items-center justify-center min-h-[calc(100vh-4rem)] px-4 py-12 bg-slate-50 dark:bg-slate-950 transition-colors">
       <div className="w-full max-w-lg p-8 border rounded-2xl shadow-lg glass-card">
         <div className="text-center space-y-2 mb-8">
-          <h1 className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">Student Sign Up</h1>
+          <h1 className="text-3xl font-extrabold text-teal-600 dark:text-teal-400">Student Sign Up</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">Join and book your free demo session instantly</p>
         </div>
 
@@ -73,7 +73,7 @@ const StudentRegister = () => {
                   name="name"
                   type="text"
                   required
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="John Doe"
                   value={formData.name}
                   onChange={handleChange}
@@ -91,7 +91,7 @@ const StudentRegister = () => {
                   name="email"
                   type="email"
                   required
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="john@example.com"
                   value={formData.email}
                   onChange={handleChange}
@@ -109,7 +109,7 @@ const StudentRegister = () => {
                   name="password"
                   type="password"
                   required
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="••••••••"
                   value={formData.password}
                   onChange={handleChange}
@@ -127,7 +127,7 @@ const StudentRegister = () => {
                   name="phone"
                   type="tel"
                   required
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="9876543210"
                   value={formData.phone}
                   onChange={handleChange}
@@ -144,7 +144,7 @@ const StudentRegister = () => {
                   id="parentName"
                   name="parentName"
                   type="text"
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="Ramesh Doe"
                   value={formData.parentName}
                   onChange={handleChange}
@@ -162,7 +162,7 @@ const StudentRegister = () => {
                   name="area"
                   type="text"
                   required
-                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                  className="w-full pl-10 pr-4 py-2 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                   placeholder="e.g. Patia, Nayapalli"
                   value={formData.area}
                   onChange={handleChange}
@@ -176,7 +176,7 @@ const StudentRegister = () => {
               <select
                 id="class"
                 name="class"
-                className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                 value={formData.class}
                 onChange={handleChange}
               >
@@ -192,7 +192,7 @@ const StudentRegister = () => {
               <select
                 id="board"
                 name="board"
-                className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 text-sm"
+                className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm"
                 value={formData.board}
                 onChange={handleChange}
               >
@@ -206,7 +206,7 @@ const StudentRegister = () => {
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center justify-center gap-2 w-full py-3 mt-4 text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 rounded-xl shadow-md transition duration-200"
+            className="flex items-center justify-center gap-2 w-full py-3 mt-4 text-sm font-bold text-white bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 rounded-xl shadow-md transition duration-200"
           >
             {loading ? 'Creating Account...' : 'Register Now'}
             <Sparkles className="w-4 h-4" />
@@ -215,7 +215,7 @@ const StudentRegister = () => {
 
         <div className="mt-6 pt-4 border-t border-slate-200 dark:border-slate-850 text-center text-sm text-slate-500 dark:text-slate-400">
           Already have an account?{' '}
-          <Link to="/login/student" className="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+          <Link to="/login/student" className="font-semibold text-teal-600 dark:text-teal-400 hover:underline">
             Login
           </Link>
         </div>

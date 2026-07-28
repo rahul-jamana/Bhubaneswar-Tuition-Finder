@@ -919,7 +919,7 @@ const PostTutorProfile = () => {
 
                 <div className="flex items-center justify-between pt-2 border-t border-slate-200/50 mt-2 font-bold text-[10px]">
                   <span className="text-amber-500 flex items-center gap-0.5"><Star className="w-3.5 h-3.5 fill-amber-500 text-amber-500" /> New</span>
-                  <span className="text-indigo-600">INR {formData.fees || '0'}/mo</span>
+                  <span className="text-teal-600">INR {formData.fees || '0'}/mo</span>
                   <span className="text-slate-500 flex items-center gap-0.5"><MapPin className="w-3 h-3" /> {formData.area}</span>
                 </div>
               </div>

@@ -115,14 +115,14 @@ const TutorRegister = () => {
     <div className="flex items-center justify-center min-h-[calc(100vh-4rem)] px-4 py-12 bg-slate-50 dark:bg-slate-950 transition-colors">
       <div className="w-full max-w-2xl p-8 border rounded-2xl shadow-lg glass-card">
         <div className="text-center space-y-2 mb-8">
-          <h1 className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">Tutor Registration</h1>
+          <h1 className="text-3xl font-extrabold text-teal-600 dark:text-teal-400">Tutor Registration</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">Register your profile to reach thousands of parents in Bhubaneswar</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-6">
           {/* Section 1: Credentials */}
           <div className="border-b border-slate-200 dark:border-slate-800 pb-4">
-            <h3 className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 uppercase tracking-wide mb-3">1. Login Credentials & Basics</h3>
+            <h3 className="text-sm font-semibold text-teal-600 dark:text-teal-400 uppercase tracking-wide mb-3">1. Login Credentials & Basics</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-1">
                 <label className="text-xs font-semibold">Full Name *</label>
@@ -192,7 +192,7 @@ const TutorRegister = () => {
 
           {/* Section 2: Tutoring Details */}
           <div className="border-b border-slate-200 dark:border-slate-800 pb-4">
-            <h3 className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 uppercase tracking-wide mb-3">2. Tutoring Details</h3>
+            <h3 className="text-sm font-semibold text-teal-600 dark:text-teal-400 uppercase tracking-wide mb-3">2. Tutoring Details</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-1">
                 <label className="text-xs font-semibold">Highest Qualification *</label>
@@ -278,7 +278,7 @@ const TutorRegister = () => {
                 <label className="text-xs font-semibold">Bhubaneswar Area Location *</label>
                 <select
                   name="area"
-                  className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  className="w-full px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
                   value={formData.area}
                   onChange={handleChange}
                 >
@@ -292,7 +292,7 @@ const TutorRegister = () => {
 
           {/* Section 3: Preference Toggles */}
           <div>
-            <h3 className="text-sm font-semibold text-indigo-600 dark:text-indigo-400 uppercase tracking-wide mb-3">3. Teaching Modes & Boards</h3>
+            <h3 className="text-sm font-semibold text-teal-600 dark:text-teal-400 uppercase tracking-wide mb-3">3. Teaching Modes & Boards</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <label className="text-xs font-bold block">Boards</label>
@@ -304,7 +304,7 @@ const TutorRegister = () => {
                         value={board}
                         checked={formData.boards.includes(board)}
                         onChange={(e) => handleArrayChange(e, 'boards')}
-                        className="rounded text-indigo-600 border-slate-300 focus:ring-indigo-500"
+                        className="rounded text-teal-600 border-slate-300 focus:ring-teal-500"
                       />
                       <span>{board}</span>
                     </label>
@@ -322,7 +322,7 @@ const TutorRegister = () => {
                         value={mode}
                         checked={formData.teachingMode.includes(mode)}
                         onChange={(e) => handleArrayChange(e, 'teachingMode')}
-                        className="rounded text-indigo-600 border-slate-300 focus:ring-indigo-500"
+                        className="rounded text-teal-600 border-slate-300 focus:ring-teal-500"
                       />
                       <span>{mode}</span>
                     </label>
@@ -347,7 +347,7 @@ const TutorRegister = () => {
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center justify-center gap-2 w-full py-3 mt-4 text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 rounded-xl shadow-md transition duration-200"
+            className="flex items-center justify-center gap-2 w-full py-3 mt-4 text-sm font-bold text-white bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 rounded-xl shadow-md transition duration-200"
           >
             {loading ? 'Submitting Application...' : 'Register as Tutor'}
             <Sparkles className="w-4 h-4" />
@@ -356,7 +356,7 @@ const TutorRegister = () => {
 
         <div className="mt-6 pt-4 border-t border-slate-200 dark:border-slate-850 text-center text-sm text-slate-500 dark:text-slate-400">
           Already registered?{' '}
-          <Link to="/login/tutor" className="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">
+          <Link to="/login/tutor" className="font-semibold text-teal-600 dark:text-teal-400 hover:underline">
             Login
           </Link>
         </div>

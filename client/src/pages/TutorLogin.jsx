@@ -35,7 +35,7 @@ const TutorLogin = () => {
     <div className="flex items-center justify-center min-h-[calc(100vh-4rem)] px-4 py-12 bg-slate-50 dark:bg-slate-950 transition-colors">
       <div className="w-full max-w-md p-8 border rounded-2xl shadow-lg glass-card">
         <div className="text-center space-y-2 mb-8">
-          <h1 className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">Tutor Sign In</h1>
+          <h1 className="text-3xl font-extrabold text-teal-600 dark:text-teal-400">Tutor Sign In</h1>
           <p className="text-sm text-slate-500 dark:text-slate-400">Manage your profile, availability, and demo requests</p>
         </div>
 
@@ -49,7 +49,7 @@ const TutorLogin = () => {
                 id="email"
                 type="email"
                 required
-                className="w-full pl-10 pr-4 py-2.5 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full pl-10 pr-4 py-2.5 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="tutor@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
@@ -66,7 +66,7 @@ const TutorLogin = () => {
                 id="password"
                 type="password"
                 required
-                className="w-full pl-10 pr-4 py-2.5 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                className="w-full pl-10 pr-4 py-2.5 bg-white/50 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-500"
                 placeholder="••••••••"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
@@ -78,7 +78,7 @@ const TutorLogin = () => {
           <button
             type="submit"
             disabled={loading}
-            className="flex items-center justify-center gap-2 w-full py-3 text-sm font-bold text-white bg-indigo-600 hover:bg-indigo-700 disabled:bg-indigo-400 rounded-xl shadow-md transition duration-200"
+            className="flex items-center justify-center gap-2 w-full py-3 text-sm font-bold text-white bg-teal-600 hover:bg-teal-700 disabled:bg-teal-400 rounded-xl shadow-md transition duration-200"
           >
             {loading ? 'Signing in...' : 'Sign In'}
             <LogIn className="w-4 h-4" />
@@ -87,7 +87,7 @@ const TutorLogin = () => {
 
         <div className="mt-8 pt-6 border-t border-slate-200 dark:border-slate-850 text-center text-sm text-slate-500 dark:text-slate-400">
           Want to offer tuitions?{' '}
-          <Link to="/register/tutor" className="font-semibold text-indigo-600 dark:text-indigo-400 hover:underline inline-flex items-center gap-0.5">
+          <Link to="/register/tutor" className="font-semibold text-teal-600 dark:text-teal-400 hover:underline inline-flex items-center gap-0.5">
             Register as a Tutor
             <ArrowRight className="w-3.5 h-3.5" />
           </Link>

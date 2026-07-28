@@ -3,7 +3,7 @@ import React from 'react';
 const PrivacyPolicy = () => {
   return (
     <div className="max-w-4xl mx-auto px-4 py-16 sm:px-6 lg:px-8 space-y-6 text-sm leading-relaxed text-slate-650 dark:text-slate-400 bg-slate-50 dark:bg-slate-950 transition-colors">
-      <h1 className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400">Privacy Policy</h1>
+      <h1 className="text-3xl font-extrabold text-teal-600 dark:text-teal-400">Privacy Policy</h1>
       <p className="text-xs text-slate-400">Last updated: July 2026</p>
       
       <p>

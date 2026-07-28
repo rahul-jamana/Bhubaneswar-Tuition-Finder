@@ -9,8 +9,8 @@ const ProtectedRoute = ({ children, allowedRoles }) => {
     return (
       <div className="flex items-center justify-center min-h-screen bg-slate-50 dark:bg-slate-950">
         <div className="relative w-16 h-16">
-          <div className="absolute top-0 left-0 w-full h-full border-4 border-indigo-200 rounded-full dark:border-indigo-900"></div>
-          <div className="absolute top-0 left-0 w-full h-full border-4 border-indigo-600 rounded-full animate-spin border-t-transparent"></div>
+          <div className="absolute top-0 left-0 w-full h-full border-4 border-teal-200 rounded-full dark:border-teal-900"></div>
+          <div className="absolute top-0 left-0 w-full h-full border-4 border-teal-600 rounded-full animate-spin border-t-transparent"></div>
         </div>
       </div>
     );
