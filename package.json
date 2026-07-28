@@ -1,0 +1,12 @@
+{
+  "name": "bhubaneswar-tuition-finder",
+  "version": "1.0.0",
+  "description": "Full Stack Tuition Finder platform for Bhubaneswar",
+  "scripts": {
+    "install-all": "npm install --prefix server && npm install --prefix client",
+    "seed": "npm run seed --prefix server",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "start": "echo \"\nTo start the app, open two terminals:\n1. run: npm run server\n2. run: npm run client\n\nOr run them individually.\" && exit 0"
+  }
+}
