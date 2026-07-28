@@ -64,7 +64,7 @@ const Home = () => {
           
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight leading-tight">
             Find the Perfect Tutor in{' '}
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-600 to-violet-500 dark:from-teal-400 dark:to-violet-400">
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-teal-600 via-emerald-500 to-cyan-500 dark:from-teal-400 dark:via-emerald-400 dark:to-cyan-400 animate-pulse-soft">
               Bhubaneswar
             </span>
           </h1>
@@ -123,7 +123,7 @@ const Home = () => {
             {/* Search Submit */}
             <button
               type="submit"
-              className="w-full md:w-auto px-8 py-3 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-xl flex items-center justify-center gap-2 shadow-lg transition duration-200 shrink-0"
+              className="w-full md:w-auto px-8 py-3 bg-teal-600 hover:bg-teal-700 hover:scale-105 active:scale-95 text-white font-bold rounded-xl flex items-center justify-center gap-2 btn-glow-teal transition duration-200 shrink-0"
             >
               <Search className="w-4 h-4" />
               <span>Search</span>

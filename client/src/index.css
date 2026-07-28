@@ -207,3 +207,26 @@ input:focus, select:focus, textarea:focus {
 .skeleton {
   @apply animate-pulse bg-slate-200 dark:bg-slate-800 rounded-xl;
 }
+
+/* 9. Attractive Glow Button Utilities */
+.btn-glow-teal {
+  box-shadow: 0 4px 14px 0 rgba(13, 148, 136, 0.4);
+}
+.btn-glow-teal:hover {
+  box-shadow: 0 6px 20px 0 rgba(13, 148, 136, 0.6);
+  transform: translateY(-1px);
+}
+
+/* 10. Colorful Backdrop Blur Blobs (Public Attraction) */
+.bg-blob-teal {
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+}
+.bg-blob-emerald {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, rgba(255, 255, 255, 0) 70%);
+}
+.dark .bg-blob-teal {
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.08) 0%, rgba(15, 23, 42, 0) 70%);
+}
+.dark .bg-blob-emerald {
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.06) 0%, rgba(15, 23, 42, 0) 70%);
+}
