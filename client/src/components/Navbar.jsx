@@ -37,7 +37,7 @@ const Navbar = () => {
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-6">
             <Link to="/search" className="text-sm font-medium hover:text-indigo-600 transition-colors">Find Tutors</Link>
-            <Link to="/post-tutor-profile" className="text-sm font-medium hover:text-blue-650 transition-colors text-blue-600 font-semibold dark:text-blue-400">Post Tutor Profile</Link>
+            <Link to="/post-tutor-profile" className="text-sm font-medium hover:text-teal-650 transition-colors text-teal-600 font-semibold dark:text-teal-400">Post Tutor Profile</Link>
             <Link to="/about" className="text-sm font-medium hover:text-indigo-600 transition-colors">About Us</Link>
             <Link to="/contact" className="text-sm font-medium hover:text-indigo-600 transition-colors">Contact</Link>
 
@@ -148,7 +148,7 @@ const Navbar = () => {
       {isOpen && (
         <div className="md:hidden glass-navbar border-t border-slate-100 dark:border-slate-800/50 px-4 pt-2 pb-4 space-y-2">
           <Link to="/search" onClick={() => setIsOpen(false)} className="block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Find Tutors</Link>
-          <Link to="/post-tutor-profile" onClick={() => setIsOpen(false)} className="block px-3 py-2 rounded-lg text-base font-medium text-blue-600 hover:bg-slate-100 dark:hover:bg-slate-800">Post Tutor Profile</Link>
+          <Link to="/post-tutor-profile" onClick={() => setIsOpen(false)} className="block px-3 py-2 rounded-lg text-base font-medium text-teal-600 hover:bg-slate-100 dark:hover:bg-slate-800">Post Tutor Profile</Link>
           <Link to="/about" onClick={() => setIsOpen(false)} className="block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">About Us</Link>
           <Link to="/contact" onClick={() => setIsOpen(false)} className="block px-3 py-2 rounded-lg text-base font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</Link>
           

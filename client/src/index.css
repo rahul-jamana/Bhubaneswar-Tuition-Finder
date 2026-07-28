@@ -28,32 +28,32 @@ a, button, select, input, textarea {
 
 /* Keyboard Navigation Focus States (A11y Friendly) */
 *:focus-visible {
-  outline: 2px solid #2563eb !important;
+  outline: 2px solid #0d9488 !important;
   outline-offset: 2px !important;
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.2) !important;
+  box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.2) !important;
 }
 
 .dark *:focus-visible {
-  outline: 2px solid #3b82f6 !important;
+  outline: 2px solid #14b8a6 !important;
   outline-offset: 2px !important;
-  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.25) !important;
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.25) !important;
 }
 
 /* Dynamic Form Input Glow Focus States */
 input:focus, select:focus, textarea:focus {
   background-color: #ffffff !important;
-  border-color: #2563eb !important;
-  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15) !important;
+  border-color: #0d9488 !important;
+  box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.15) !important;
 }
 
 .dark input:focus, .dark select:focus, .dark textarea:focus {
   background-color: #0f172a !important;
-  border-color: #3b82f6 !important;
-  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2) !important;
+  border-color: #14b8a6 !important;
+  box-shadow: 0 0 0 4px rgba(20, 184, 166, 0.2) !important;
 }
 
 /* ==========================================
-   ✨ PREMIUM CSS DESIGN SYSTEM & AESTHETICS
+   ✨ PREMIUM CSS DESIGN SYSTEM & AESTHETICS (TEAL THEME)
    ========================================== */
 
 /* 1. Premium Glassmorphic Cards */
@@ -62,7 +62,7 @@ input:focus, select:focus, textarea:focus {
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid rgba(255, 255, 255, 0.35);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.04),
+  box-shadow: 0 8px 32px 0 rgba(13, 148, 136, 0.04),
               0 1px 2px 0 rgba(0, 0, 0, 0.02);
 }
 
@@ -76,13 +76,13 @@ input:focus, select:focus, textarea:focus {
 
 .glass-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.07),
+  box-shadow: 0 12px 40px 0 rgba(13, 148, 136, 0.07),
               0 2px 4px 0 rgba(0, 0, 0, 0.03);
-  border-color: rgba(37, 99, 235, 0.2);
+  border-color: rgba(13, 148, 136, 0.2);
 }
 
 .dark .glass-card:hover {
-  border-color: rgba(59, 130, 246, 0.15);
+  border-color: rgba(20, 184, 166, 0.15);
 }
 
 /* 2. Glassmorphic Navigation Bar */
@@ -104,13 +104,13 @@ input:focus, select:focus, textarea:focus {
 
 /* 3. Glowing Text Gradients */
 .text-gradient-blue {
-  background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%);
+  background: linear-gradient(135deg, #0f766e 0%, #0d9488 50%, #14b8a6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .dark .text-gradient-blue {
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #1d4ed8 100%);
+  background: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 50%, #0f766e 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -119,24 +119,24 @@ input:focus, select:focus, textarea:focus {
 .animated-border {
   position: relative;
   background: linear-gradient(white, white) padding-box,
-              linear-gradient(135deg, #3b82f6, #818cf8) border-box;
+              linear-gradient(135deg, #14b8a6, #2dd4bf) border-box;
   border: 1px solid transparent;
   border-radius: 16px;
 }
 
 .dark .animated-border {
   background: linear-gradient(#0f172a, #0f172a) padding-box,
-              linear-gradient(135deg, #1d4ed8, #4f46e5) border-box;
+              linear-gradient(135deg, #0f766e, #0d9488) border-box;
 }
 
 .animated-border:hover {
   background: linear-gradient(white, white) padding-box,
-              linear-gradient(135deg, #2563eb, #4f46e5, #ec4899) border-box;
+              linear-gradient(135deg, #0d9488, #0f766e, #2dd4bf) border-box;
 }
 
 .dark .animated-border:hover {
   background: linear-gradient(#0f172a, #0f172a) padding-box,
-              linear-gradient(135deg, #3b82f6, #6366f1, #d946ef) border-box;
+              linear-gradient(135deg, #14b8a6, #2dd4bf, #0d9488) border-box;
 }
 
 /* 5. Custom Readable Scrollbars */

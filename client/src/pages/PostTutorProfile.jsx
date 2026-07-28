@@ -236,7 +236,7 @@ const PostTutorProfile = () => {
     <div className="min-h-screen bg-white text-slate-900 transition-colors py-12 px-4 sm:px-6 lg:px-8">
       {/* 1. Header */}
       <div className="max-w-4xl mx-auto text-center space-y-4 mb-12">
-        <h1 className="text-4xl font-extrabold text-blue-600 tracking-tight">Post Tutor Profile</h1>
+        <h1 className="text-4xl font-extrabold text-teal-600 tracking-tight">Post Tutor Profile</h1>
         <p className="max-w-xl mx-auto text-slate-500 text-sm sm:text-base">
           Fill out the onboarding application forms below, verify your location, and post your profile.
         </p>
@@ -254,7 +254,7 @@ const PostTutorProfile = () => {
           <button
             key={step.id}
             onClick={() => setSection(step.id)}
-            className={`pb-3 px-4 border-b-2 transition ${section === step.id ? 'border-blue-600 text-blue-600 font-bold' : 'border-transparent text-slate-400'}`}
+            className={`pb-3 px-4 border-b-2 transition ${section === step.id ? 'border-teal-600 text-teal-600 font-bold' : 'border-transparent text-slate-400'}`}
           >
             {step.label}
           </button>
@@ -266,8 +266,8 @@ const PostTutorProfile = () => {
         {loading && (
           <div className="absolute inset-0 bg-white/70 z-50 flex items-center justify-center rounded-2xl">
             <div className="flex flex-col items-center gap-3">
-              <div className="w-12 h-12 border-4 border-blue-600 border-t-transparent rounded-full animate-spin"></div>
-              <p className="text-sm font-bold text-blue-600">Submitting Profile details...</p>
+              <div className="w-12 h-12 border-4 border-teal-600 border-t-transparent rounded-full animate-spin"></div>
+              <p className="text-sm font-bold text-teal-600">Submitting Profile details...</p>
             </div>
           </div>
         )}
@@ -275,7 +275,7 @@ const PostTutorProfile = () => {
         {/* Section 1: Personal Details */}
         {section === 'personal' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><User className="w-5 h-5" /> Personal Details</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><User className="w-5 h-5" /> Personal Details</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="space-y-1.5">
                 <label className="font-semibold block">Full Name *</label>
@@ -284,7 +284,7 @@ const PostTutorProfile = () => {
                   type="text"
                   required
                   placeholder="Prof. Sonali Pradhan"
-                  className={`w-full px-3 py-2 border rounded-xl bg-slate-50/50 ${formErrors.name ? 'border-red-500 focus:ring-red-500' : 'border-slate-200 focus:ring-blue-500'}`}
+                  className={`w-full px-3 py-2 border rounded-xl bg-slate-50/50 ${formErrors.name ? 'border-red-500 focus:ring-red-500' : 'border-slate-200 focus:ring-teal-500'}`}
                   value={formData.name}
                   onChange={handleInputChange}
                 />
@@ -320,7 +320,7 @@ const PostTutorProfile = () => {
               </div>
 
               <div className="space-y-1.5">
-                <label className="font-semibold block flex items-center gap-1"><Calendar className="w-4 h-4 text-blue-600" /> Date of Birth *</label>
+                <label className="font-semibold block flex items-center gap-1"><Calendar className="w-4 h-4 text-teal-600" /> Date of Birth *</label>
                 <input
                   name="dob"
                   type="date"
@@ -360,7 +360,7 @@ const PostTutorProfile = () => {
                 </div>
                 
                 <div>
-                  <label className="flex items-center gap-1.5 px-4 py-2 border rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-50 transition border-blue-200 text-blue-600 bg-white">
+                  <label className="flex items-center gap-1.5 px-4 py-2 border rounded-xl text-xs font-bold cursor-pointer hover:bg-slate-50 transition border-teal-200 text-teal-600 bg-white">
                     <Upload className="w-4 h-4" />
                     Select Image
                     <input
@@ -380,7 +380,7 @@ const PostTutorProfile = () => {
               <button
                 type="button"
                 onClick={() => setSection('professional')}
-                className="flex items-center gap-1 px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow"
+                className="flex items-center gap-1 px-5 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -392,7 +392,7 @@ const PostTutorProfile = () => {
         {/* Section 2: Education & Bio */}
         {section === 'professional' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><GraduationCap className="w-5 h-5" /> Education & Experience</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><GraduationCap className="w-5 h-5" /> Education & Experience</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
               <div className="space-y-1.5">
                 <label className="font-semibold block">Highest Qualification *</label>
@@ -476,7 +476,7 @@ const PostTutorProfile = () => {
               <button
                 type="button"
                 onClick={() => setSection('teaching')}
-                className="flex items-center gap-1 px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow"
+                className="flex items-center gap-1 px-5 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -488,7 +488,7 @@ const PostTutorProfile = () => {
         {/* Section 3: Teaching Details */}
         {section === 'teaching' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><BookOpen className="w-5 h-5" /> Teaching Details</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><BookOpen className="w-5 h-5" /> Teaching Details</h2>
             
             <div className="space-y-4 text-sm">
               {/* Subjects Multi Select */}
@@ -500,7 +500,7 @@ const PostTutorProfile = () => {
                       key={sub}
                       type="button"
                       onClick={() => handleToggleArray(sub, 'subjects')}
-                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.subjects.includes(sub) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
+                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.subjects.includes(sub) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
                     >
                       {sub}
                     </button>
@@ -518,7 +518,7 @@ const PostTutorProfile = () => {
                       key={c}
                       type="button"
                       onClick={() => handleToggleArray(c, 'classes')}
-                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.classes.includes(c) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
+                      className={`px-3 py-1.5 border rounded-lg text-xs font-semibold transition ${formData.classes.includes(c) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-500'}`}
                     >
                       {c}
                     </button>
@@ -538,7 +538,7 @@ const PostTutorProfile = () => {
                         value={board}
                         checked={formData.boards.includes(board)}
                         onChange={(e) => handleToggleArray(board, 'boards')}
-                        className="rounded text-blue-600 border-slate-350 focus:ring-blue-500"
+                        className="rounded text-teal-600 border-slate-350 focus:ring-teal-500"
                       />
                       <span>{board}</span>
                     </label>
@@ -558,7 +558,7 @@ const PostTutorProfile = () => {
                         value={mode.toLowerCase()}
                         checked={formData.teachingMode.includes(mode.toLowerCase())}
                         onChange={(e) => handleToggleArray(mode.toLowerCase(), 'teachingMode')}
-                        className="rounded text-blue-600 border-slate-350 focus:ring-blue-500"
+                        className="rounded text-teal-600 border-slate-350 focus:ring-teal-500"
                       />
                       <span>{mode}</span>
                     </label>
@@ -591,7 +591,7 @@ const PostTutorProfile = () => {
               <button
                 type="button"
                 onClick={() => setSection('location')}
-                className="flex items-center gap-1 px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow"
+                className="flex items-center gap-1 px-5 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -603,7 +603,7 @@ const PostTutorProfile = () => {
         {/* Section 4: Bhubaneswar Location & Map */}
         {section === 'location' && (
           <div className="space-y-6">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><MapPin className="w-5 h-5" /> Bhubaneswar Location</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><MapPin className="w-5 h-5" /> Bhubaneswar Location</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
               <div className="space-y-1.5">
@@ -674,7 +674,7 @@ const PostTutorProfile = () => {
 
             {/* Interactive Draggable Leaflet Map */}
             <div className="space-y-2 pt-2 border-t border-slate-100">
-              <label className="text-sm font-semibold block flex items-center gap-1.5"><Map className="w-4 h-4 text-blue-600" /> Draggable Marker: Drag Pin to Set Address Location *</label>
+              <label className="text-sm font-semibold block flex items-center gap-1.5"><Map className="w-4 h-4 text-teal-600" /> Draggable Marker: Drag Pin to Set Address Location *</label>
               <div className="h-[280px] border rounded-2xl overflow-hidden shadow">
                 <MapContainer center={[formData.latitude, formData.longitude]} zoom={13} scrollWheelZoom={false}>
                   <TileLayer
@@ -689,7 +689,7 @@ const PostTutorProfile = () => {
                     icon={bluePinIcon}
                   >
                     <Popup>
-                      <div className="text-xs font-semibold text-blue-600">
+                      <div className="text-xs font-semibold text-teal-600">
                         Draggable Marker<br/>Drag to set coordinates.
                       </div>
                     </Popup>
@@ -709,7 +709,7 @@ const PostTutorProfile = () => {
               <button
                 type="button"
                 onClick={() => setSection('pricing')}
-                className="flex items-center gap-1 px-5 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 shadow"
+                className="flex items-center gap-1 px-5 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 shadow"
               >
                 Next Section
                 <ChevronRight className="w-4 h-4" />
@@ -721,7 +721,7 @@ const PostTutorProfile = () => {
         {/* Section 5: Fees, Availability, Documents & Verification */}
         {section === 'pricing' && (
           <div className="space-y-6 text-sm">
-            <h2 className="text-xl font-bold text-blue-600 border-b pb-2 flex items-center gap-1.5"><DollarSign className="w-5 h-5" /> Fees, Availability & Documents</h2>
+            <h2 className="text-xl font-bold text-teal-600 border-b pb-2 flex items-center gap-1.5"><DollarSign className="w-5 h-5" /> Fees, Availability & Documents</h2>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="space-y-1.5">
@@ -765,7 +765,7 @@ const PostTutorProfile = () => {
                       key={day}
                       type="button"
                       onClick={() => handleToggleArray(day, 'availabilityDays')}
-                      className={`px-2.5 py-1.5 border rounded-lg transition ${formData.availabilityDays.includes(day) ? 'bg-blue-50 border-blue-500 text-blue-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-550'}`}
+                      className={`px-2.5 py-1.5 border rounded-lg transition ${formData.availabilityDays.includes(day) ? 'bg-teal-50 border-teal-500 text-teal-600 font-bold' : 'bg-white hover:bg-slate-50 text-slate-550'}`}
                     >
                       {day}
                     </button>
@@ -790,7 +790,7 @@ const PostTutorProfile = () => {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4 border-t border-slate-100">
               {/* Certificate */}
               <div className="space-y-2">
-                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-blue-600" /> Qualification Certificate *</label>
+                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-teal-600" /> Qualification Certificate *</label>
                 <div className="border border-dashed border-slate-200 p-4 rounded-xl text-center space-y-3 bg-slate-50/30">
                   {previews.certificate ? (
                     <div className="relative inline-block w-28 h-20 border rounded overflow-hidden">
@@ -814,7 +814,7 @@ const PostTutorProfile = () => {
 
               {/* ID Proof */}
               <div className="space-y-2">
-                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-blue-600" /> Aadhaar / ID Proof Document *</label>
+                <label className="font-semibold block flex items-center gap-1"><FileText className="w-4 h-4 text-teal-600" /> Aadhaar / ID Proof Document *</label>
                 <div className="border border-dashed border-slate-200 p-4 rounded-xl text-center space-y-3 bg-slate-50/30">
                   {previews.idProof ? (
                     <div className="relative inline-block w-28 h-20 border rounded overflow-hidden">
@@ -859,7 +859,7 @@ const PostTutorProfile = () => {
                 <button
                   type="button"
                   onClick={() => setShowPreviewModal(true)}
-                  className="flex items-center gap-1 px-4 py-2.5 border border-slate-200 text-blue-600 font-bold rounded-xl text-xs hover:bg-blue-50 transition shadow-sm"
+                  className="flex items-center gap-1 px-4 py-2.5 border border-slate-200 text-teal-600 font-bold rounded-xl text-xs hover:bg-teal-50 transition shadow-sm"
                 >
                   <Eye className="w-4 h-4" />
                   Preview Profile
@@ -868,7 +868,7 @@ const PostTutorProfile = () => {
                   type="button"
                   disabled={loading}
                   onClick={handleSubmit}
-                  className="flex items-center gap-1 px-6 py-2.5 bg-blue-600 text-white font-bold rounded-xl text-xs hover:bg-blue-700 disabled:bg-blue-400 shadow-md transition duration-150"
+                  className="flex items-center gap-1 px-6 py-2.5 bg-teal-600 text-white font-bold rounded-xl text-xs hover:bg-teal-700 disabled:bg-teal-400 shadow-md transition duration-150"
                 >
                   Post Tutor Profile
                   <Send className="w-4 h-4" />
@@ -890,7 +890,7 @@ const PostTutorProfile = () => {
               <X className="w-5 h-5" />
             </button>
 
-            <h3 className="text-lg font-bold border-b pb-2 mb-4 text-blue-600 flex items-center gap-1.5"><Sparkles className="w-5 h-5 animate-float" /> Tutor Card Preview</h3>
+            <h3 className="text-lg font-bold border-b pb-2 mb-4 text-teal-600 flex items-center gap-1.5"><Sparkles className="w-5 h-5 animate-float" /> Tutor Card Preview</h3>
             
             {/* Tutor card mockup */}
             <div className="p-5 border rounded-xl bg-slate-50 flex gap-4">
@@ -911,7 +911,7 @@ const PostTutorProfile = () => {
                 
                 {formData.subjects.length > 0 ? (
                   <div className="flex flex-wrap gap-1">
-                    {formData.subjects.map(s => <span key={s} className="px-1.5 py-0.5 bg-blue-50 text-blue-600 rounded text-[9px] font-bold">{s}</span>)}
+                    {formData.subjects.map(s => <span key={s} className="px-1.5 py-0.5 bg-teal-50 text-teal-600 rounded text-[9px] font-bold">{s}</span>)}
                   </div>
                 ) : (
                   <p className="italic text-slate-400">No subjects chosen yet</p>
@@ -929,7 +929,7 @@ const PostTutorProfile = () => {
               <button
                 type="button"
                 onClick={() => setShowPreviewModal(false)}
-                className="px-5 py-2 bg-blue-600 text-white font-bold rounded-xl text-xs shadow hover:bg-blue-700"
+                className="px-5 py-2 bg-teal-600 text-white font-bold rounded-xl text-xs shadow hover:bg-teal-700"
               >
                 Close Preview
               </button>
